@@ -23,17 +23,17 @@ function App({ today }: { today: Date }) {
 
   return (
     <>
-      <section class="center">
+      <section id="center">
         <div>
           <MyHeatMap title="Notes" data={notes} startDate={startDate} darkMode={darkMode} />
         </div>
       </section>
-      <section class="center">
+      <section id="center">
         <div>
           <MyHeatMap title="Tasks" data={tasks} startDate={startDate} darkMode={darkMode} />
         </div>
       </section>
-      <section class="center">
+      <section id="center">
         <div>
           <MyHeatMap title="Posts" data={posts} startDate={startDate} darkMode={darkMode} />
         </div>
